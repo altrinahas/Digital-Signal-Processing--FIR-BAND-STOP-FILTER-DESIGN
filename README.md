@@ -1,3 +1,4 @@
+
 # Digital-Signal-Processing--FIR-BAND-STOP-FILTER-DESIGN
 ## AIM:
 To generate design of Band Stop FIR digital filter using Window.
@@ -67,3 +68,4 @@ disp(hn);
 <img width="562" height="506" alt="dsp_exp_6" src="https://github.com/user-attachments/assets/2e305b2a-4f35-450e-a25b-94d7e49dd5a7" />
 
 ## RESULT:
+<img width="1156" height="867" alt="WhatsApp Image 2026-12-19 at 11 11 48 AM (1)" src="https://github.com/user-attachments/assets/05cec87d-6454-4d6d-9ebb-cdc23191661e" />
